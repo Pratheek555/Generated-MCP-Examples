@@ -1,0 +1,9 @@
+# MCP Server Environment Variables
+# Copy this file to .env and fill in the values you want to use as defaults.
+
+ROCKETCHAT_BASE_URL=http://localhost:3000
+ROCKETCHAT_USERNAME=Falcon
+ROCKETCHAT_PASSWORD=IAMnotETERNAL55!
+ROCKETCHAT_RESUME_TOKEN=
+ROCKETCHAT_AUTH_TOKEN=gRSjQqu5iNhwHMwoSTyo4wXcYT4UBS2KKVwu-7_btx8
+ROCKETCHAT_USER_ID=A2LGTGrp4vpKygAwL
